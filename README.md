@@ -1,6 +1,6 @@
 # Burock DoCo
 
-YouTube, Instagram, Facebook ve X videolarını **MP4** (en fazla 1080p) ya da **MP3** olarak indiren basit bir program.
+YouTube, Instagram, Facebook, X ve TikTok videolarını **MP4** (en fazla 1080p) ya da **MP3** olarak indiren basit bir program.
 
 Bu sayfa sadece indirme sayfasıdır; burada kod yoktur.
 
@@ -28,8 +28,11 @@ Bu link her zaman en yeni sürümü indirir.
 
 ### Güncelleme
 
-Yeni sürüm çıktığında program açılışta üstte ince bir bant gösterir: **"Yeni sürüm var · İndir"**.
-Aynı linkten yeni dosyayı indirip kurman yeterli. Ayarların ve indirme geçmişin korunur.
+1.1'den itibaren güncellemeler uygulamanın içinden yapılır. Yeni sürüm çıktığında program üstte bir bant gösterir;
+**Şimdi güncelle**'ye basman yeterli. Ayarların ve indirme geçmişin korunur.
+
+> **1.0 kullanıyorsan:** 1.1'i bir kez elle indirmen gerekir. Yukarıdaki linkten dosyayı indirip kur.
+> Ayarların ve indirme geçmişin yine korunur.
 
 ### Kaldırma
 

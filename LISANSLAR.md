@@ -10,6 +10,22 @@ Bu bileşenlerin lisans metinleri programın içinde de vardır: **Ayarlar → H
 - Kaynak kodu: https://github.com/yt-dlp/yt-dlp
 - Lisans metni: https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE
 
+## gallery-dl
+
+- Görevi: fotoğrafları ve çoklu gönderileri indirir
+- Lisans: **GNU GPL v2**
+- Sürüm: `1.32.22`
+- Kaynak kodu: https://codeberg.org/mikf/gallery-dl
+- Lisans metni: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+## deno
+
+- Görevi: yt-dlp'nin YouTube için kullandığı JavaScript çalıştırıcısı
+- Lisans: **MIT**
+- Sürüm: `2.9.9`
+- Kaynak kodu: https://github.com/denoland/deno
+- Lisans metni: https://github.com/denoland/deno/blob/main/LICENSE.md
+
 ## FFmpeg
 
 - Görevi: videoları MP4'e, sesi MP3'e çevirir

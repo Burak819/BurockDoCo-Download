@@ -1,3 +1,5 @@
+**Türkçe** · [English](README.en.md)
+
 # Burock DoCo
 
 YouTube, Instagram, Facebook, X ve TikTok'tan **video**, **ses** ve **fotoğraf** indiren basit bir program.
@@ -8,6 +10,7 @@ YouTube, Instagram, Facebook, X ve TikTok'tan **video**, **ses** ve **fotoğraf*
   içeren gönderilerde istediklerini seçersin.
 - **Dosya onar:** bilgisayarındaki açılmayan, sesi kayan ya da WhatsApp'a gitmeyen bir videoyu düzeltir, dosyayı başka
   bir formata dönüştürür. Orijinal dosyana dokunmaz.
+- **Dört hazır tema** (Amber, Fosfor, Buz, Teleks) ve kendi özel teman. Türkçe ve İngilizce.
 
 Bu sayfa sadece indirme sayfasıdır; burada kod yoktur.
 
@@ -17,13 +20,13 @@ Bu sayfa sadece indirme sayfasıdır; burada kod yoktur.
 
 ### İndir
 
-**[⬇ BurockDoCo-Bilgisayar-Windows.exe](https://github.com/Burak819/BurockDoCo-Indir/releases/latest/download/BurockDoCo-Bilgisayar-Windows.exe)**
+**[⬇ BurockDoCo-Windows.exe](https://github.com/Burak819/BurockDoCo-Download/releases/latest/download/BurockDoCo-Windows.exe)**
 
 Bu link her zaman en yeni sürümü indirir.
 
 ### Kurulum
 
-1. Yukarıdaki linkten `BurockDoCo-Bilgisayar-Windows.exe` dosyasını indir.
+1. Yukarıdaki linkten `BurockDoCo-Windows.exe` dosyasını indir.
 2. İndirilen dosyayı çift tıklayarak aç.
 3. Windows mavi bir uyarı gösterebilir: **"Windows kişisel bilgisayarınızı korudu"** (SmartScreen).
    Bunun sebebi programın imzalı bir yayımcıdan gelmemesidir ("bilinmeyen yayımcı").
@@ -34,12 +37,12 @@ Bu link her zaman en yeni sürümü indirir.
    - Masaüstüne ve Başlat menüsüne **Burock DoCo** kısayolu eklenir.
 5. Program ilk açılışta gerekli araçları (ffmpeg, ffprobe, deno, gallery-dl) resmi kaynaklarından indirir.
    Bu bir kez yapılır, yaklaşık **260 MB** iner ve internet bağlantısı gerekir. Bitince indirme ekranı kendiliğinden açılır.
-   - Bağlantı koparsa **Tekrar dene**'ye bas; kaldığı yerden devam eder.
+   - Bağlantı koparsa **TEKRAR DENE**'ye bas; kaldığı yerden devam eder.
 
 ### Güncelleme
 
 1.1'den itibaren güncellemeler uygulamanın içinden yapılır. Yeni sürüm çıktığında program üstte bir bant gösterir;
-**Şimdi güncelle**'ye basman yeterli. Ayarların, hesapların ve indirme geçmişin korunur.
+**ŞİMDİ GÜNCELLE**'ye basman yeterli. Ayarların, hesapların ve indirme geçmişin korunur.
 
 Programın kullandığı araçların yeni sürümleri arka planda, kendiliğinden iner.
 
@@ -57,10 +60,10 @@ Windows **Ayarlar → Uygulamalar → Yüklü uygulamalar** içinden **Burock Do
 
 **Yakında.**
 
-Hazır olduğunda dosya adı `BurockDoCo-Telefon-Android.apk` olacak ve bu sayfadaki aynı sürümlere (Releases) eklenecek.
+Hazır olduğunda dosya adı `BurockDoCo-Android.apk` olacak ve bu sayfadaki aynı sürümlere (Releases) eklenecek.
 
 ---
 
-Lisans bilgileri için: [LISANSLAR.md](LISANSLAR.md)
+Lisans bilgileri için: [LICENSES.md](LICENSES.md)
 
 > **Not:** Sürüm sayfasındaki "Source code" dosyalarına gerek yok, onları indirme.

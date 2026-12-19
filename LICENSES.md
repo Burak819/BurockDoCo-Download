@@ -5,9 +5,9 @@
 Burock DoCo aşağıdaki açık kaynaklı yazılımları ve yazı tipini kullanır.
 Bu bileşenlerin lisans metinleri programın içinde de vardır: **F4 AYARLAR → hesaplar ve diğer → hakkında → lisanslar**.
 
-1.2'den itibaren **gallery-dl**, **deno** ve **FFmpeg** (ffmpeg ve ffprobe) kurulum dosyasının içinde gelmez.
+**gallery-dl**, **deno** ve **FFmpeg** (ffmpeg ve ffprobe) kurulum dosyasının içinde gelmez.
 Program bunları ilk açılışta aşağıda yazan resmi adreslerden, değiştirilmemiş olarak indirir ve doğrular. Yeni sürümleri
-daha sonra arka planda inebilir; aşağıdaki sürümler Burock DoCo 1.3 çıktığında indirilenlerdir. **yt-dlp** kurulum
+daha sonra arka planda inebilir; aşağıdaki sürümler Burock DoCo 1.0 çıktığında indirilenlerdir. **yt-dlp** kurulum
 dosyasıyla gelir ve kendini günceller.
 
 ## yt-dlp
@@ -67,9 +67,9 @@ dosyasıyla gelir ve kendini günceller.
 Burock DoCo uses the open-source software and the font below.
 Their license texts are also inside the app: **F4 SETTINGS → accounts and more → about → licenses**.
 
-Since 1.2, **gallery-dl**, **deno** and **FFmpeg** (ffmpeg and ffprobe) are not inside the installer. On the first start
+**gallery-dl**, **deno** and **FFmpeg** (ffmpeg and ffprobe) are not inside the installer. On the first start
 the app downloads them, unmodified, from the official addresses below and verifies them. Newer versions may be downloaded
-in the background later; the versions below are the ones downloaded when Burock DoCo 1.3 came out. **yt-dlp** comes with
+in the background later; the versions below are the ones downloaded when Burock DoCo 1.0 came out. **yt-dlp** comes with
 the installer and updates itself.
 
 ### yt-dlp

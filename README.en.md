@@ -43,13 +43,10 @@ This link always downloads the newest version.
 
 ### Updates
 
-Since 1.1, updates are done inside the app. When a new version is out, the app shows a band at the top; just press
+Updates are done inside the app. When a new version is out, the app shows a band at the top; just press
 **UPDATE NOW**. Your settings, accounts and download history are kept.
 
 New versions of the tools the app uses are downloaded in the background by themselves.
-
-> **If you use 1.0:** you need to download the new version by hand once. Download the file from the link above and install
-> it. Your settings and download history are kept as well.
 
 ### Uninstalling
 

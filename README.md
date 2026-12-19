@@ -41,13 +41,10 @@ Bu link her zaman en yeni sürümü indirir.
 
 ### Güncelleme
 
-1.1'den itibaren güncellemeler uygulamanın içinden yapılır. Yeni sürüm çıktığında program üstte bir bant gösterir;
+Güncellemeler uygulamanın içinden yapılır. Yeni sürüm çıktığında program üstte bir bant gösterir;
 **ŞİMDİ GÜNCELLE**'ye basman yeterli. Ayarların, hesapların ve indirme geçmişin korunur.
 
 Programın kullandığı araçların yeni sürümleri arka planda, kendiliğinden iner.
-
-> **1.0 kullanıyorsan:** Yeni sürümü bir kez elle indirmen gerekir. Yukarıdaki linkten dosyayı indirip kur.
-> Ayarların ve indirme geçmişin yine korunur.
 
 ### Kaldırma
 

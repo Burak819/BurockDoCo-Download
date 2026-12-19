@@ -1,6 +1,13 @@
 # Burock DoCo
 
-YouTube, Instagram, Facebook, X ve TikTok videolarını **MP4** (en fazla 1080p) ya da **MP3** olarak indiren basit bir program.
+YouTube, Instagram, Facebook, X ve TikTok'tan **video**, **ses** ve **fotoğraf** indiren basit bir program.
+
+- **Video:** 144p'den 8K'ya kadar, videoda hangi kaliteler varsa. 1080p ve altı her yerde açılır (WhatsApp dahil).
+- **Ses:** MP3, M4A, Opus, OGG ve WAV ya da sitedeki orijinal ses. Sıkıştırılan formatlarda 64–320 kbps.
+- **Fotoğraflar ve çoklu gönderiler:** fotoğraflar orijinal kalitesinde iner; birden çok fotoğraf ya da video
+  içeren gönderilerde istediklerini seçersin.
+- **Dosya onar:** bilgisayarındaki açılmayan, sesi kayan ya da WhatsApp'a gitmeyen bir videoyu düzeltir, dosyayı başka
+  bir formata dönüştürür. Orijinal dosyana dokunmaz.
 
 Bu sayfa sadece indirme sayfasıdır; burada kod yoktur.
 
@@ -25,19 +32,24 @@ Bu link her zaman en yeni sürümü indirir.
 4. Kurulum sihirbazında **İleri** → **İleri** → **Bitir**'e bas.
    - Yönetici izni istemez; program sadece senin kullanıcı hesabına kurulur.
    - Masaüstüne ve Başlat menüsüne **Burock DoCo** kısayolu eklenir.
+5. Program ilk açılışta gerekli araçları (ffmpeg, ffprobe, deno, gallery-dl) resmi kaynaklarından indirir.
+   Bu bir kez yapılır, yaklaşık **260 MB** iner ve internet bağlantısı gerekir. Bitince indirme ekranı kendiliğinden açılır.
+   - Bağlantı koparsa **Tekrar dene**'ye bas; kaldığı yerden devam eder.
 
 ### Güncelleme
 
 1.1'den itibaren güncellemeler uygulamanın içinden yapılır. Yeni sürüm çıktığında program üstte bir bant gösterir;
-**Şimdi güncelle**'ye basman yeterli. Ayarların ve indirme geçmişin korunur.
+**Şimdi güncelle**'ye basman yeterli. Ayarların, hesapların ve indirme geçmişin korunur.
 
-> **1.0 kullanıyorsan:** 1.1'i bir kez elle indirmen gerekir. Yukarıdaki linkten dosyayı indirip kur.
+Programın kullandığı araçların yeni sürümleri arka planda, kendiliğinden iner.
+
+> **1.0 kullanıyorsan:** Yeni sürümü bir kez elle indirmen gerekir. Yukarıdaki linkten dosyayı indirip kur.
 > Ayarların ve indirme geçmişin yine korunur.
 
 ### Kaldırma
 
 Windows **Ayarlar → Uygulamalar → Yüklü uygulamalar** içinden **Burock DoCo**'yu kaldırabilirsin.
-İndirdiğin videolar silinmez.
+İndirdiğin dosyalar silinmez.
 
 ---
 

@@ -24,6 +24,11 @@ This page is only for downloading; there is no code here.
 
 This link always downloads the newest version.
 
+> **If Windows shows a warning:** Burock DoCo does not use a paid code signing certificate. That is why Windows shows a
+> SmartScreen warning, as it does for new and little-known apps; it is not a virus warning.
+> To continue, click **More info › Run anyway**.
+> Download the app only from this GitHub page; don't trust copies from anywhere else.
+
 ### Installation
 
 1. Download `BurockDoCo-Windows.exe` from the link above.

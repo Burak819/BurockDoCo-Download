@@ -24,6 +24,11 @@ Bu sayfa sadece indirme sayfasıdır; burada kod yoktur.
 
 Bu link her zaman en yeni sürümü indirir.
 
+> **Windows uyarısı çıkarsa:** Burock DoCo ücretli bir kod imzalama sertifikası kullanmıyor. Windows, yeni ve az bilinen
+> uygulamalarda bu yüzden SmartScreen uyarısı gösterir; bu bir virüs uyarısı değildir.
+> Devam etmek için **Ek bilgi › Yine de çalıştır**'a bas.
+> Uygulamayı sadece bu GitHub sayfasından indir; başka yerden indirilen kopyalara güvenme.
+
 ### Kurulum
 
 1. Yukarıdaki linkten `BurockDoCo-Windows.exe` dosyasını indir.

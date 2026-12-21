@@ -60,7 +60,7 @@ Windows **Ayarlar → Uygulamalar → Yüklü uygulamalar** içinden **Burock Do
 
 ## 📱 Telefon (Android)
 
-**Android 10 ve üstü**, sadece **64 bit (arm64)** telefonlar ve tabletler. Son yıllarda çıkan telefonların neredeyse hepsi böyledir.
+**Android 10 ve üstü**, sadece **64 bit (arm64)** telefonlar ve tabletler.
 
 ### İndir
 

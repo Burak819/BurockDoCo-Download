@@ -62,7 +62,7 @@ The files you downloaded are not deleted.
 
 ## 📱 Phone (Android)
 
-**Android 10 or newer**, only **64-bit (arm64)** phones and tablets. Almost every phone of the last years is one.
+**Android 10 or newer**, only **64-bit (arm64)** phones and tablets.
 
 ### Download
 

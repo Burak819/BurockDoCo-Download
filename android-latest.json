@@ -1,0 +1,11 @@
+{
+    "version":  "1.0.0",
+    "versionCode":  1,
+    "url":  "https://github.com/Burak819/BurockDoCo-Download/releases/download/android-v1.0/BurockDoCo-Android.apk",
+    "size":  56769096,
+    "sha256":  "84e8c765489b9bff307b1efaf7ab7d86427f8a509d4452a37622f45d300d9786",
+    "notes":  {
+                  "tr":  "İlk Android sürümü.",
+                  "en":  "The first Android version."
+              }
+}

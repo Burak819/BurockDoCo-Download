@@ -60,9 +60,43 @@ Windows **Ayarlar → Uygulamalar → Yüklü uygulamalar** içinden **Burock Do
 
 ## 📱 Telefon (Android)
 
-**Yakında.**
+**Android 10 ve üstü**, sadece **64 bit (arm64)** telefonlar ve tabletler. Son yıllarda çıkan telefonların neredeyse hepsi böyledir.
 
-Hazır olduğunda dosya adı `BurockDoCo-Android.apk` olacak ve bu sayfadaki aynı sürümlere (Releases) eklenecek.
+### İndir
+
+**[⬇ BurockDoCo-Android.apk](https://github.com/Burak819/BurockDoCo-Download/releases/download/android-v1.0/BurockDoCo-Android.apk)**
+
+### Kurulum
+
+1. Yukarıdaki linki telefonunda aç ve dosyayı indir. Tarayıcı "bu tür dosyalar zararlı olabilir" derse indirmeyi onayla.
+2. İnen `BurockDoCo-Android.apk` dosyasına dokun.
+3. Telefon ilk seferde **bilinmeyen uygulama yükleme izni** ister. **Ayarlar**'a dokun, dosyayı açtığın uygulamanın
+   (örneğin Chrome ya da Dosyalar) iznini aç ve geri dön. İstersen kurulumdan sonra bu izni kapatabilirsin.
+4. **Yükle**'ye dokun.
+
+**Uyarı çıkarsa:** bu uyarılar uygulama Google Play'den gelmediği ve yeni olduğu için çıkar; tek başına virüs
+bulunduğu anlamına gelmez. Düğmelerin adı telefona göre değişebilir.
+
+- **Google Play Protect** "Uygulamanın taranması öneriliyor" diyebilir: uygulamayı ilk kez görüyordur ve kontrol için
+  Google'a göndermek ister. **Uygulamayı tara**'ya dokun; tarama biraz sürer, sonra kurulum devam eder. Taramak
+  istemezsen **Taramadan yükle** yazısına dokun; görünmüyorsa önce **Diğer ayrıntılar**'ı aç. Dikkat: **Uygulamayı
+  yükleme** düğmesi kurulumdan vazgeçer.
+- **Xiaomi, Redmi ve POCO** telefonlar kurulumdan önce kendi güvenlik taramasını yapar ve kaynağı bilinmeyen uygulama
+  için uyarır. Tarama bitince kuruluma devam etmeyi seç.
+- Uyarı belirli bir **zararlı yazılım adı** verirse kurma. Dosyayı bu sayfadan indirdiğinden emin ol ve yeniden indir.
+
+Uygulamayı sadece bu GitHub sayfasından indir; başka yerden indirilen kopyalara güvenme.
+
+### Güncelleme
+
+Yeni sürüm çıkınca uygulama indirme ekranının üstünde haber verir. **ŞİMDİ GÜNCELLE**'ye bas; telefon ilk seferde
+Burock DoCo için de yukarıdaki yükleme iznini ister. Uygulama inen dosyanın gerçek olduğunu denetler. Ayarların,
+hesapların ve indirme geçmişin korunur.
+
+### Kaynak kodu
+
+Android uygulamasının kaynak kodu açıktır (GPL-3.0): **[BurockDoCo-Android](https://github.com/Burak819/BurockDoCo-Android)**.
+Kullandığı programların lisansları uygulamanın içindedir: **AYARLAR › hakkında › bileşen lisansları**.
 
 ---
 

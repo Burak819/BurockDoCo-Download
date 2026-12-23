@@ -8,6 +8,9 @@ YouTube, Instagram, Facebook, X ve TikTok'tan **video**, **ses** ve **fotoğraf*
 - **Ses:** MP3, M4A, Opus, OGG ve WAV ya da sitedeki orijinal ses. Sıkıştırılan formatlarda 64–320 kbps.
 - **Fotoğraflar ve çoklu gönderiler:** fotoğraflar orijinal kalitesinde iner; birden çok fotoğraf ya da video
   içeren gönderilerde istediklerini seçersin.
+- **Video düzenleyici (bilgisayar):** video, GIF ve sesleri kes, böl, birleştir, kırp, döndür, hızını değiştir, altına
+  müzik ekle. Sonucu video, GIF, MP3 ya da fotoğraf olarak, istersen 10 MB gibi bir hedef boyutla kaydet. Orijinal
+  dosyana dokunmaz.
 - **Dosya onar:** bilgisayarındaki açılmayan, sesi kayan ya da WhatsApp'a gitmeyen bir videoyu düzeltir, dosyayı başka
   bir formata dönüştürür. Orijinal dosyana dokunmaz.
 - **Dört hazır tema** (Amber, Fosfor, Buz, Teleks) ve kendi özel teman. Türkçe ve İngilizce.

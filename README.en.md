@@ -8,6 +8,9 @@ A simple app that downloads **video**, **audio** and **photos** from YouTube, In
 - **Audio:** MP3, M4A, Opus, OGG and WAV, or the site's original sound. 64–320 kbps for the compressed formats.
 - **Photos and posts with several items:** photos are saved in their original quality; in posts with more than one photo
   or video you choose the ones you want.
+- **Video editor (computer):** cut, split, join, crop, rotate and change the speed of videos, GIFs and sounds, and add
+  music. Save the result as a video, GIF, MP3 or photo, with a target size such as 10 MB if you like. Your original file
+  is not touched.
 - **Repair files:** fixes a video on your computer that won't open, is out of sync or can't be sent on WhatsApp, and
   converts it if needed. Your original file is not touched.
 - **Four ready-made themes** (Amber, Phosphor, Ice, Telex) and your own custom theme. In Turkish and English.
